@@ -1,0 +1,19 @@
+{
+  "watchOptions": {
+    "poll": 1000,
+    "ignored": ["node_modules/**", ".git/**", "dist/**", ".angular/**"],
+    "aggregateTimeout": 300,
+    "followSymlinks": false
+  },
+  "devServer": {
+    "hot": true,
+    "liveReload": true,
+    "watchFiles": {
+      "paths": ["src/**/*"],
+      "options": {
+        "usePolling": true,
+        "interval": 1000
+      }
+    }
+  }
+}
